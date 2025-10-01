@@ -1,42 +1,68 @@
 <template>
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <div class="container-fluid">
-            <a class="navbar-brand titulo" href="#">Ricardo Cedraz</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Sobre</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Projetos</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Contato</a>
-                    </li>
-                </ul>
-            </div>
+    <header class="navbar">
+        <div class="navbar-brand">
+            <span>Ricardo Cedraz</span>
         </div>
-    </nav>
+
+        <nav class="navbar-nav">
+            <a href="#contato" class="nav-button">
+                Contato
+            </a>
+        </nav>
+    </header>
 </template>
 
 <script>
 export default {
-    name: 'AppHeader'
+    name: 'NavBar'
 }
 </script>
 
 <style scoped>
+/*
+  Estilos de cores:
+  Fundo: #0A0A0A
+  Texto Principal: #F5F5F5
+  Azul Vibrante: #00FFFF
+*/
 
-.titulo {
-    font-size: 1.5rem;
-    font-weight: bold;
+.navbar {
+
+    background-color: #0A0A0A;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 5%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
+.navbar-brand span {
+    color: #F5F5F5;
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-button {
+    text-decoration: none;
+    color: #F5F5F5;
+    background-color: transparent;
+    border: 2px solid #00FFFF;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: #FFC72C;
+    color: #0A0A0A;
+    box-shadow: 0 0 15px #FFC72C;
+    border-color: #FFC72C;
+}
 </style>

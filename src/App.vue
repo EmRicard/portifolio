@@ -1,23 +1,28 @@
-<template>
-  <div id="app">
-    <AppHeader />
-    <CarrosselHome />
-  <router-view></router-view>
-  </div>
-</template>
-
 <script>
 import AppHeader from './components/AppHeader.vue';
-import CarrosselHome from './components/CarrosselHome.vue';
+import CardComponent from './components/CardComponent.vue';
+import ProjectsSection from './components/ProjectsSection.vue';
 
 export default {
   name: 'App',
   components: {
     AppHeader,
-    CarrosselHome
+    CardComponent,
+    ProjectsSection
   }
 }
 </script>
+
+<template>
+  <div id="app">
+    <AppHeader />
+    <CardComponent />
+    <ProjectsSection />
+    <router-view></router-view>
+  </div>
+</template>
+
+
 
 <style>
 
