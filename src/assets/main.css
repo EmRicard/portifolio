@@ -6,5 +6,8 @@
     --font-secundaria: 'Space Mono', monospace;
 }
 
-/* body {
-    /* --font-family: var(--font-principal); */
+body {
+    --font-family: var(--font-principal);
+    margin: 0;
+    padding: 0;
+}

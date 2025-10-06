@@ -1,13 +1,17 @@
 <template>
     <header class="navbar">
         <div class="navbar-brand">
-            <span>Ricardo Cedraz</span>
+            <router-link to="/">
+                <span>Ricardo Cedraz</span>
+            </router-link>
         </div>
 
         <nav class="navbar-nav">
-            <a href="#contato" class="nav-button">
-                Contato
-            </a>
+            <router-link to="/contato">
+                <button class="nav-button">
+                    Contato
+                </button>
+            </router-link>
         </nav>
     </header>
 </template>
@@ -39,6 +43,10 @@ export default {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.navbar-brand a {
+    text-decoration: none;
 }
 
 .navbar-brand span {

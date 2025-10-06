@@ -1,29 +1,22 @@
 <script>
+import { defineComponent } from 'vue';
 import AppHeader from './components/AppHeader.vue';
-import CardComponent from './components/CardComponent.vue';
-import ProjectsSection from './components/ProjectsSection.vue';
+import AppFooter from './components/AppFooter.vue';
 
-export default {
+export default defineComponent( {
   name: 'App',
   components: {
     AppHeader,
-    CardComponent,
-    ProjectsSection
+    AppFooter
   }
-}
+});
 </script>
 
 <template>
+  
   <div id="app">
     <AppHeader />
-    <CardComponent />
-    <ProjectsSection />
-    <router-view></router-view>
+    <router-view />
+    <AppFooter />
   </div>
 </template>
-
-
-
-<style>
-
-</style>
