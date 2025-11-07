@@ -87,7 +87,7 @@ export default {
 }
 
 .project-image-container {
-    height: 200px;
+    height: 300px;
     overflow: hidden;
 }
 

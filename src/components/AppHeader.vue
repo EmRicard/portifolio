@@ -12,6 +12,11 @@
                     Contato
                 </button>
             </router-link>
+            <router-link to="/sobre">
+                <button class="nav-button">
+                    Sobre Mim
+                </button>
+            </router-link>
         </nav>
     </header>
 </template>
@@ -65,6 +70,8 @@ export default {
     border-radius: 5px;
     font-weight: 600;
     transition: all 0.3s ease;
+    cursor: pointer;
+    margin: 10px;
 }
 
 .nav-button:hover {
@@ -72,5 +79,11 @@ export default {
     color: #0A0A0A;
     box-shadow: 0 0 15px #FFC72C;
     border-color: #FFC72C;
+}
+
+.navbar-nav{
+    display: flex;
+    gap: 1rem;
+    display: inline-block
 }
 </style>

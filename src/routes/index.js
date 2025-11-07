@@ -8,6 +8,10 @@ const routes = [
         {
             path: '/contato',
             component: () => import('../views/ContatoView.vue')
+        },
+        {
+            path: '/sobre',
+            component: () => import('../views/SobreView.vue')
         }
 
 ];
@@ -16,6 +20,10 @@ const routes = [
 const router = createRouter({
         history: createWebHistory(),
         routes,
+
+        scrollBehavior() {
+            return { top: 0, behavior: 'smooth' };
+        }
     });
 
     

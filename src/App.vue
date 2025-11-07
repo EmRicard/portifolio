@@ -13,10 +13,7 @@ export default defineComponent( {
 </script>
 
 <template>
-  
-  <div id="app">
-    <AppHeader />
-    <router-view />
-    <AppFooter />
-  </div>
+  <AppHeader />
+  <router-view />
+  <AppFooter />
 </template>
